@@ -1,3 +1,4 @@
+// output pin is pin 12
 const int buzzerPin = 12;
 
 void setup() {
