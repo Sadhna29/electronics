@@ -1,4 +1,4 @@
-// set up output pims
+// set up output pins
 void setup() {
   pinMode(12, OUTPUT);
   pinMode(10, OUTPUT);
