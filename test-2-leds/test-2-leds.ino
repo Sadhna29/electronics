@@ -4,6 +4,7 @@ void setup() {
   pinMode(8, OUTPUT);
 }
 
+// looped code runs indefinitely
 void loop() {
   digitalWrite(12, HIGH);
   delay(200);
