@@ -1,11 +1,15 @@
-void setup() {
-  pinMode(9, OUTPUT);
-  pinMode(10, OUTPUT);
-  pinMode(11, OUTPUT);
+void setup() {}
+
+void fade(int from, int to) {
+  for (int i = 0; i <= 255; i++) {
+    analogWrite(from, 255 - i);   // one colour fades out
+    analogWrite(to, i);           // the next fades in
+    delay(3);
+  }
 }
-//constant loop has white led on
+
 void loop() {
-  digitalWrite(9, HIGH); //setting all the colours to high creates white light
-  digitalWrite(10, HIGH);
-  digitalWrite(11, HIGH);
+  fade(9, 10);    // red to green
+  fade(10, 11);   // green to blue
+  fade(11, 9);    // blue to red
 }
